@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/live/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"/live/_next/static/chunks/1xjdu9us9uo94.js"
+b:"/live/_next/static/chunks/2lt7eamgc4s6a.js"
+c:"/live/_next/static/chunks/3qbe-yyk4imyb.js"
+d:I[20736,["$2","$a","$b","$c"],"Venue"]
+e:I[97367,["$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+14:"MetadataBoundary"
+15:I[97367,["$2"],"$14"]
+17:I[68027,["$2"],"default",1]
+:HL["/live/_next/static/chunks/2__pcso1g775r.css","style"]
+:HC["/",""]
+:HL["/live/_next/static/chunks/29syjov_-6_2a.css","style"]
+:HL["/live/_next/static/media/bodoni-moda-latin-standard-normal.3xehn9bxakuo0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+6:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Ld",null,{"variant":"workspace"}],[["$","link","0",{"rel":"stylesheet","href":"/live/_next/static/chunks/29syjov_-6_2a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/live/_next/static/chunks/1xjdu9us9uo94.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/live/_next/static/chunks/2lt7eamgc4s6a.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/live/_next/static/chunks/3qbe-yyk4imyb.js","async":true,"nonce":"$undefined"}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":false,"v":null}}]]
+8:[["children",{"s":"workspace","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q9"}]]
+7:[["children",{"s":"venue","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q8"}]]
+5:[["children",{"s":"demo","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
+0:{"P":null,"c":["","demo","venue","workspace",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/live/_next/static/chunks/2__pcso1g775r.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/live/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","style",null,{"children":"@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }"}],["$","meta",null,{"httpEquiv":"Content-Security-Policy","content":"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"}]]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"style":{"minHeight":"100svh","display":"grid","placeContent":"center","gap":"1.25rem","padding":"2rem"},"children":[["$","h1",null,{"style":{"fontSize":"clamp(2rem, 6vw, 4rem)","lineHeight":1.05},"children":"Nothing at this address"}],["$","p",null,{"children":"Please check the link you were given."}],["$","p",null,{"children":["$","a",null,{"className":"btn","href":"https://www.realistictalha.tech/contact","children":["Contact ","Muhammad Talha Rana"]}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[["$","link","0",{"rel":"stylesheet","href":"/live/_next/static/chunks/2__pcso1g775r.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"Vy-rKJsI0q4L4uvQYeHLQ"}
+6:C
+13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+18:I[27201,["$2"],"IconMark"]
+10:null
+16:[["$","title","0",{"children":"Alder Yard, workspace planner demo"}],["$","meta","1",{"name":"description","content":"The venue planner set up for a shared workspace. Fictional business, sample data."}],["$","meta","2",{"name":"referrer","content":"no-referrer"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"icon","href":"/live/icon.svg?icon.1819ivgo1dk4k.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","5",{}]]

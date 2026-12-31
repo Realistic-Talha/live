@@ -1,0 +1,8 @@
+:HL["/live/_next/static/chunks/2__pcso1g775r.css","style"]
+:HC["/",""]
+:HL["/live/_next/static/chunks/34clxpt6ozyek.css","style"]
+:HL["/live/_next/static/media/saira-stencil-one-latin-400-normal.1re8yba6p_5re.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"quote","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"demo","h":96,"c":"$Q2"}]]
+0:{"b":"Vy-rKJsI0q4L4uvQYeHLQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
