@@ -1,9 +1,11 @@
 :HL["/live/_next/static/chunks/2__pcso1g775r.css","style"]
 :HC["/",""]
-:HL["/live/_next/static/chunks/29syjov_-6_2a.css","style"]
+:HL["/live/_next/static/chunks/0scv3rwpf3la4.css","style"]
+:HL["/live/_next/static/chunks/1r2iokrx1fx-j.css","style"]
+:HL["/live/_next/static/chunks/1r-tttht9-7_g.css","style"]
 :HL["/live/_next/static/media/bodoni-moda-latin-standard-normal.3xehn9bxakuo0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":"workspace","h":96,"c":"$Q4"}]]
 2:[["children",{"s":"venue","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"demo","h":96,"c":"$Q2"}]]
-0:{"b":"Vy-rKJsI0q4L4uvQYeHLQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"xuIYK9QUL8vmravdlAGaA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

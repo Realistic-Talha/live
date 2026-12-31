@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:"/live/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:I[97367,["$2"],"OutletBoundary"]
+c:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$2"],"$e"]
+11:"MetadataBoundary"
+12:I[97367,["$2"],"$11"]
+14:I[68027,["$2"],"default",1]
+:HL["/live/_next/static/chunks/2__pcso1g775r.css","style"]
+:HC["/",""]
+:HL["/live/_next/static/chunks/1npt_2pwoxag1.css","style"]
+:HL["/live/_next/static/chunks/39v0fbd7a-zwh.css","style"]
+:HL["/live/_next/static/chunks/3ubwogh5u6gvs.css","style"]
+:HL["/live/_next/static/chunks/2bjm2i-lc1otw.css","style"]
+6:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$La",[["$","link","0",{"rel":"stylesheet","href":"/live/_next/static/chunks/1npt_2pwoxag1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/live/_next/static/chunks/39v0fbd7a-zwh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/live/_next/static/chunks/3ubwogh5u6gvs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/live/_next/static/chunks/2bjm2i-lc1otw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/live/_next/static/chunks/1cyzbfc7yxo-_.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/live/_next/static/chunks/2sszyptmrfe3v.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/live/_next/static/chunks/3mf_8z-l5ias5.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+8:[["children",{"s":{"n":"preset","t":"d","k":"workshop-spares","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q9"}]]
+7:[["children",{"s":"stock-supplier","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q8"}]]
+5:[["children",{"s":"demo","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
+0:{"P":null,"c":["","demo","stock-supplier","workshop-spares",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/live/_next/static/chunks/2__pcso1g775r.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/live/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","style",null,{"children":"@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }"}],["$","meta",null,{"httpEquiv":"Content-Security-Policy","content":"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"}]]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"style":{"minHeight":"100svh","display":"grid","placeContent":"center","gap":"1.25rem","padding":"2rem"},"children":[["$","h1",null,{"style":{"fontSize":"clamp(2rem, 6vw, 4rem)","lineHeight":1.05},"children":"Nothing at this address"}],["$","p",null,{"children":"Please check the link you were given."}],["$","p",null,{"children":["$","a",null,{"className":"btn","href":"https://www.realistictalha.tech/contact","children":["Contact ","Muhammad Talha Rana"]}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[["$","link","0",{"rel":"stylesheet","href":"/live/_next/static/chunks/2__pcso1g775r.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"xuIYK9QUL8vmravdlAGaA"}
+15:"/live/_next/static/chunks/1cyzbfc7yxo-_.js"
+16:"/live/_next/static/chunks/2sszyptmrfe3v.js"
+17:"/live/_next/static/chunks/3mf_8z-l5ias5.js"
+18:I[88945,["$2","$15","$16","$17"],"StockSupplier"]
+6:C
+a:["$","$L18",null,{"preset":"workshop-spares"}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+19:I[27201,["$2"],"IconMark"]
+d:null
+13:[["$","title","0",{"children":"Axle & Pin, sample business"}],["$","meta","1",{"name":"description","content":"Spare parts for bicycle workshops. Invented business, sample records."}],["$","meta","2",{"name":"referrer","content":"no-referrer"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"icon","href":"/live/icon.svg?icon.1819ivgo1dk4k.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","5",{}]]
